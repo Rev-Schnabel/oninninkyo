@@ -25,6 +25,9 @@ import from_the_foot_of_Olympus_suno_v1_12_0 from './media/19th century/From_the
 import from_the_foot_of_Olympus_suno_english_v1_4_0 from './media/19th century/From_the_foot_of_Olympus.suno.english.v1.4.0.mp3';
 import from_the_foot_of_Olympus_suno_english_v1_4_1 from './media/19th century/From_the_foot_of_Olympus.suno.english.v1.4.1.mp3';
 
+import akkisenmetsu_oninnin_sousui from './media/Casual/悪鬼殲滅 おにんにん⭐︎そうすい.mp3';
+import dennoushintaku_oninnin_sousui from './media/Casual/電脳神託 おにんにん⭐︎そうすい.mp3';
+
 import { Navigation } from "../common/navigation";
 
 export const About: React.FC = () => {
@@ -136,6 +139,20 @@ export const About: React.FC = () => {
             From the foot of Olympus English (ver4.1)<br />
             <audio controls src={from_the_foot_of_Olympus_suno_english_v1_4_1} /><br /><br />
           </Typography>
+
+          <Typography variant="h6">
+            おにんにん☆そうすい
+          </Typography>
+          <Typography variant="body1" gutterBottom>
+            おにんにん☆そうすいシリーズです。<br /><br />
+          </Typography>
+          <Typography variant="body2" gutterBottom>
+            悪鬼殲滅 おにんにん⭐︎そうすい<br />
+            <audio controls src={akkisenmetsu_oninnin_sousui} /><br /><br />
+            電脳神託 おにんにん⭐︎そうすい<br />
+            <audio controls src={dennoushintaku_oninnin_sousui} /><br /><br />
+          </Typography>
+
           <Divider variant="middle" sx={{ m: 1 }}/>
           <Typography variant="body1" gutterBottom>
             オリュンポスの麓から　我らを見下ろす丸い顔<br />
